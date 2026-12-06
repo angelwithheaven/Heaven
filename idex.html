@@ -220,6 +220,31 @@
   ===================================================================== -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
 
+    <!-- 크리에이터 소개 카드: 홈 화면 상단 -->
+    <section id="creator-note" aria-label="크리에이터 소개" class="relative mb-8 sm:mb-10 flex items-center gap-3 sm:gap-4">
+      <!-- 프로필 이미지 자리: 추후 이미지 URL을 넣어 교체 -->
+      <div class="relative flex-shrink-0 w-[68px] h-[68px] sm:w-20 sm:h-20 rounded-full border border-indigo-300/30 dark:border-indigo-300/20 bg-slate-100 dark:bg-archive-surface shadow-inner overflow-visible">
+        <div class="absolute inset-1 rounded-full border border-dashed border-slate-300 dark:border-slate-600"></div>
+        <!-- 작은 천사 날개 장식 -->
+        <svg class="absolute -right-3 -top-2 w-9 h-9 text-indigo-300 dark:text-indigo-300/80 -rotate-[18deg] drop-shadow-sm" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M9 31C5 23 8 11 20 5C19 14 23 18 29 20C24 22 20 27 19 34C16 31 13 30 9 31Z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M12 27C15 21 17 15 20 9M16 29C19 24 23 21 27 20" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 소개 말풍선 -->
+      <div class="relative min-w-0 flex-1 rounded-2xl rounded-tl-sm border border-slate-200 dark:border-archive-border bg-white dark:bg-archive-surface px-4 py-3.5 sm:px-5 sm:py-4 shadow-sm">
+        <span class="block mb-1.5 text-[9px] sm:text-[10px] font-bold tracking-[0.18em] text-indigo-500 dark:text-indigo-300 uppercase">A LITTLE NOTE FROM THE CREATOR</span>
+        <p class="text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-300">안녕하세요! 이곳은 제가 만든 캐릭터와 세계관을 차곡차곡 모아둔 작은 아카이브입니다. 천천히 둘러보시고, 마음에 드는 이야기를 발견하셨으면 좋겠습니다. ♡</p>
+        <span class="absolute -left-[5px] top-4 w-2.5 h-2.5 rotate-45 border-l border-b border-slate-200 dark:border-archive-border bg-white dark:bg-archive-surface"></span>
+      </div>
+
+      <!-- 소개 영역 닫기 -->
+      <button type="button" id="creator-note-close" aria-label="소개글 닫기" class="absolute -top-2 -right-1 sm:top-0 sm:right-0 sm:relative sm:self-start flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-archive-card transition" title="소개글 닫기">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </section>
+
     <!-- 1. 홈 그리드 뷰 -->
     <section id="home-view">
       <!-- 상단 상태 표시 바 (전체 개수, 필터 정보 및 정렬 컨트롤) -->
@@ -1573,6 +1598,15 @@
         closePasswordModal();
       }
     });
+
+    // 크리에이터 소개 영역 닫기
+    const creatorNote = document.getElementById('creator-note');
+    const creatorNoteClose = document.getElementById('creator-note-close');
+    if (creatorNote && creatorNoteClose) {
+      creatorNoteClose.addEventListener('click', () => {
+        creatorNote.classList.add('hidden');
+      });
+    }
 
     // 초기 렌더링 실행
     window.addEventListener('DOMContentLoaded', () => {
