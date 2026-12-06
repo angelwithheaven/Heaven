@@ -62,11 +62,6 @@
           <p id="popup-message" class="mt-1 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">검색어가 없습니다.</p>
         </div>
       </div>
-
-      <!-- 3초 카운트다운 프로그레스 바 -->
-      <div class="mt-4 w-full h-1 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-        <div id="popup-progress" class="h-full bg-indigo-500 rounded-full w-full transition-all ease-linear"></div>
-      </div>
     </div>
   </div>
 
@@ -130,12 +125,58 @@
   <style>
     /* ===== 종이비행기 배달 애니메이션 (총 5초) ===== */
     .sky-scene { background: linear-gradient(to top, #fbcfe8 0%, #c7d2fe 45%, #1e1b4b 100%); }
-    @keyframes plane-fly {
-      0%   { transform: translate(-30%, 40%) rotate(-12deg) scale(0.9); opacity: 0; }
-      10%  { opacity: 1; }
-      35%  { transform: translate(60%, 5%) rotate(-18deg) scale(1); }
-      60%  { transform: translate(160%, -40%) rotate(-24deg) scale(0.85); }
-      100% { transform: translate(340%, -150%) rotate(-30deg) scale(0.35); opacity: 0; }
+    @keyframes plane-flight {
+      0.0% { transform: translate(-40.0px,292.0px) rotate(6.2deg) scale(1.150); opacity:0.00; }
+      2.0% { transform: translate(-38.1px,292.3px) rotate(8.8deg) scale(1.147); opacity:0.29; }
+      4.0% { transform: translate(-35.2px,292.7px) rotate(8.9deg) scale(1.143); opacity:0.57; }
+      6.0% { transform: translate(-31.5px,293.2px) rotate(7.4deg) scale(1.138); opacity:0.86; }
+      8.0% { transform: translate(-27.0px,293.6px) rotate(4.7deg) scale(1.133); opacity:1.00; }
+      10.0% { transform: translate(-21.8px,293.8px) rotate(1.1deg) scale(1.126); opacity:1.00; }
+      12.0% { transform: translate(-15.8px,293.6px) rotate(-2.9deg) scale(1.119); opacity:1.00; }
+      14.0% { transform: translate(-9.3px,293.0px) rotate(-7.1deg) scale(1.112); opacity:1.00; }
+      16.0% { transform: translate(-2.2px,291.8px) rotate(-10.9deg) scale(1.104); opacity:1.00; }
+      18.0% { transform: translate(5.4px,290.2px) rotate(-14.2deg) scale(1.096); opacity:1.00; }
+      20.0% { transform: translate(13.5px,288.1px) rotate(-16.8deg) scale(1.087); opacity:1.00; }
+      22.0% { transform: translate(21.9px,285.7px) rotate(-18.8deg) scale(1.078); opacity:1.00; }
+      24.0% { transform: translate(30.7px,283.0px) rotate(-20.3deg) scale(1.069); opacity:1.00; }
+      26.0% { transform: translate(39.8px,280.0px) rotate(-21.6deg) scale(1.059); opacity:1.00; }
+      28.0% { transform: translate(49.2px,276.7px) rotate(-22.9deg) scale(1.049); opacity:1.00; }
+      30.0% { transform: translate(58.8px,273.0px) rotate(-24.4deg) scale(1.039); opacity:1.00; }
+      32.0% { transform: translate(68.7px,268.9px) rotate(-26.4deg) scale(1.028); opacity:1.00; }
+      34.0% { transform: translate(78.8px,264.0px) rotate(-28.8deg) scale(1.017); opacity:1.00; }
+      36.0% { transform: translate(89.0px,258.2px) rotate(-31.5deg) scale(1.006); opacity:1.00; }
+      38.0% { transform: translate(99.5px,251.3px) rotate(-34.1deg) scale(0.995); opacity:1.00; }
+      40.0% { transform: translate(110.1px,243.4px) rotate(-36.6deg) scale(0.984); opacity:1.00; }
+      42.0% { transform: translate(120.9px,234.2px) rotate(-38.6deg) scale(0.972); opacity:1.00; }
+      44.0% { transform: translate(131.9px,224.0px) rotate(-40.3deg) scale(0.960); opacity:1.00; }
+      46.0% { transform: translate(143.2px,212.9px) rotate(-41.4deg) scale(0.948); opacity:1.00; }
+      48.0% { transform: translate(154.6px,201.2px) rotate(-42.2deg) scale(0.935); opacity:1.00; }
+      50.0% { transform: translate(166.2px,189.0px) rotate(-42.8deg) scale(0.923); opacity:1.00; }
+      52.0% { transform: translate(178.1px,176.6px) rotate(-43.1deg) scale(0.910); opacity:1.00; }
+      54.0% { transform: translate(190.2px,164.3px) rotate(-43.3deg) scale(0.897); opacity:1.00; }
+      56.0% { transform: translate(202.5px,152.2px) rotate(-43.4deg) scale(0.884); opacity:1.00; }
+      58.0% { transform: translate(215.0px,140.2px) rotate(-43.6deg) scale(0.870); opacity:1.00; }
+      60.0% { transform: translate(227.8px,128.5px) rotate(-43.9deg) scale(0.857); opacity:1.00; }
+      62.0% { transform: translate(240.7px,116.8px) rotate(-44.3deg) scale(0.843); opacity:1.00; }
+      64.0% { transform: translate(253.7px,105.2px) rotate(-44.8deg) scale(0.829); opacity:1.00; }
+      66.0% { transform: translate(266.9px,93.4px) rotate(-45.3deg) scale(0.815); opacity:1.00; }
+      68.0% { transform: translate(280.2px,81.4px) rotate(-45.6deg) scale(0.800); opacity:1.00; }
+      70.0% { transform: translate(293.5px,69.2px) rotate(-45.6deg) scale(0.786); opacity:1.00; }
+      72.0% { transform: translate(306.8px,56.9px) rotate(-45.3deg) scale(0.771); opacity:1.00; }
+      74.0% { transform: translate(320.0px,44.6px) rotate(-44.5deg) scale(0.756); opacity:1.00; }
+      76.0% { transform: translate(333.1px,32.6px) rotate(-43.3deg) scale(0.741); opacity:1.00; }
+      78.0% { transform: translate(345.9px,21.0px) rotate(-41.8deg) scale(0.726); opacity:1.00; }
+      80.0% { transform: translate(358.3px,10.1px) rotate(-40.0deg) scale(0.711); opacity:1.00; }
+      82.0% { transform: translate(370.3px,0.0px) rotate(-38.2deg) scale(0.696); opacity:1.00; }
+      84.0% { transform: translate(381.8px,-9.1px) rotate(-36.4deg) scale(0.680); opacity:1.00; }
+      86.0% { transform: translate(392.6px,-17.3px) rotate(-34.8deg) scale(0.664); opacity:1.00; }
+      88.0% { transform: translate(402.6px,-24.5px) rotate(-33.6deg) scale(0.648); opacity:0.86; }
+      90.0% { transform: translate(411.7px,-30.8px) rotate(-32.9deg) scale(0.632); opacity:0.71; }
+      92.0% { transform: translate(419.8px,-36.2px) rotate(-32.8deg) scale(0.616); opacity:0.57; }
+      94.0% { transform: translate(426.8px,-40.9px) rotate(-33.2deg) scale(0.600); opacity:0.43; }
+      96.0% { transform: translate(432.6px,-44.7px) rotate(-34.0deg) scale(0.583); opacity:0.29; }
+      98.0% { transform: translate(437.0px,-47.8px) rotate(-35.3deg) scale(0.567); opacity:0.14; }
+      100.0% { transform: translate(440.0px,-50.0px) rotate(-37.0deg) scale(0.550); opacity:0.00; }
     }
     @keyframes cloud-drift { from { transform: translateX(0); } to { transform: translateX(-60px); } }
     @keyframes twinkle { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
@@ -148,14 +189,14 @@
       100% { transform: scale(1); opacity: 1; }
     }
     @keyframes thanks-rise { 0% { transform: translateY(14px); opacity: 0; } 20%,100% { transform: translateY(0); opacity: 1; } }
-    @keyframes trail-fade { 0% { stroke-dashoffset: 300; opacity: 0; } 30% { opacity: .9; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes trail-fade { 0% { opacity: 0; } 18% { opacity: .55; } 70% { opacity: .4; } 100% { opacity: 0; } }
     @keyframes scene-fade { 0% { opacity: 0; } 6% { opacity: 1; } 94% { opacity: 1; } 100% { opacity: 0; } }
-    .anim-plane { animation: plane-fly 5s ease-in-out forwards; }
+    .anim-plane { animation: plane-flight 5s linear forwards; transform-box: view-box; transform-origin: 0 0; opacity: 0; }
     .anim-cloud { animation: cloud-drift 5s linear forwards; }
     .anim-star { animation: twinkle 1.4s ease-in-out infinite; }
     .anim-heart { animation: heart-pop 5s ease-out forwards; transform-origin: center; }
     .anim-thanks { animation: thanks-rise 5s ease-out forwards; }
-    .anim-trail { stroke-dasharray: 300; animation: trail-fade 5s ease-out forwards; }
+    .anim-trail { animation: trail-fade 5s ease-out forwards; }
     .anim-scene { animation: scene-fade 5s linear forwards; }
   </style>
 
@@ -222,22 +263,43 @@
 
     <!-- 크리에이터 소개 카드: 홈 화면 상단 -->
     <section id="creator-note" aria-label="크리에이터 소개" class="relative mb-8 sm:mb-10 flex items-center gap-3 sm:gap-4">
-      <!-- 왼쪽 천사 날개 장식 -->
-      <div class="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 drop-shadow-sm" aria-hidden="true">
-        <svg class="w-full h-full -rotate-12" viewBox="0 0 48 48">
-          <path d="M9 34C3 27 5 16 13 9C17 6 22 5 27 7C22 12 22 17 25 21C29 24 34 25 40 23C38 32 30 39 21 40C16 40 12 38 9 34Z" fill="#FFFFFF" stroke="#D8DCE8" stroke-width="1.5" stroke-linejoin="round"/>
-          <path d="M12 32C16 29 20 24 23 18M17 36C21 32 26 29 32 28M12 25C15 22 17 18 19 14" fill="none" stroke="#E5E7EF" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- 프로필 이미지 + 양옆에 붙은 작은 날개 (날개는 프로필 뒤쪽에서 살짝 겹쳐 나옴) -->
+      <div class="relative flex-shrink-0 w-9 h-9 sm:w-10 sm:h-10 mx-4 sm:mx-5">
+        <svg width="0" height="0" class="absolute" aria-hidden="true">
+          <defs>
+            <linearGradient id="cn-wing-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="100%" stop-color="#e3e8fb"/>
+            </linearGradient>
+          </defs>
         </svg>
+        <!-- 왼쪽 날개 -->
+        <svg class="absolute top-0 right-[80%] w-6 sm:w-7 h-auto drop-shadow-sm pointer-events-none" viewBox="0 0 36 30" style="transform-origin:right center; transform:rotate(-14deg);" aria-hidden="true">
+          <g fill="url(#cn-wing-grad)" stroke="#c3cbe8" stroke-width="0.9" stroke-linejoin="round">
+              <path d="M35 19 C28 20 16 23 6 28 C16 29 27 27 34 23 Z"/>
+              <path d="M35 16 C26 11 12 11 2 16 C12 18 22 20 33 21 Z"/>
+              <path d="M35 13 C29 5 17 2 5 4 C14 7 21 10 33 17 Z"/>
+            </g>
+        </svg>
+        <!-- 오른쪽 날개 (좌우 반전) -->
+        <svg class="absolute top-0 left-[80%] w-6 sm:w-7 h-auto drop-shadow-sm pointer-events-none" viewBox="0 0 36 30" style="transform-origin:left center; transform:rotate(14deg);" aria-hidden="true">
+          <g transform="translate(36 0) scale(-1 1)">
+            <g fill="url(#cn-wing-grad)" stroke="#c3cbe8" stroke-width="0.9" stroke-linejoin="round">
+              <path d="M35 19 C28 20 16 23 6 28 C16 29 27 27 34 23 Z"/>
+              <path d="M35 16 C26 11 12 11 2 16 C12 18 22 20 33 21 Z"/>
+              <path d="M35 13 C29 5 17 2 5 4 C14 7 21 10 33 17 Z"/>
+            </g>
+          </g>
+        </svg>
+        <!-- 프로필 이미지 자리: 추후 <img>로 교체 -->
+        <div class="relative z-10 w-full h-full rounded-full overflow-hidden border border-indigo-300/40 dark:border-indigo-300/25 bg-slate-100 dark:bg-archive-surface shadow-inner"></div>
       </div>
 
-      <!-- 프로필 이미지 자리: 추후 이미지 URL을 넣어 교체 -->
-      <div class="relative flex-shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-full border border-indigo-300/30 dark:border-indigo-300/20 bg-slate-100 dark:bg-archive-surface shadow-inner"></div>
-
       <!-- 소개 말풍선 -->
-      <div class="relative min-w-0 flex-1 rounded-2xl rounded-tl-sm border border-slate-200 dark:border-archive-border bg-white dark:bg-archive-surface px-4 py-3.5 sm:px-5 sm:py-4 shadow-sm">
+      <div class="relative min-w-0 flex-1 rounded-2xl border border-slate-200 dark:border-archive-border bg-white dark:bg-archive-surface px-4 py-3.5 sm:px-5 sm:py-4 shadow-sm">
         <span class="block mb-1.5 text-[9px] sm:text-[10px] font-bold tracking-[0.18em] text-indigo-500 dark:text-indigo-300 uppercase">A LITTLE NOTE FROM THE CREATOR</span>
-        <p class="text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-300">안녕하세요! 이곳은 제가 만든 캐릭터와 세계관을 차곡차곡 모아둔 작은 아카이브입니다. 천천히 둘러보시고, 마음에 드는 이야기를 발견하셨으면 좋겠습니다. ♡</p>
-        <span class="absolute -left-[5px] top-4 w-2.5 h-2.5 rotate-45 border-l border-b border-slate-200 dark:border-archive-border bg-white dark:bg-archive-surface"></span>
+        <p class="text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-300">안녕하세요! 이곳은 제가 만든 캐릭터와 세계관을 차곡차곡 모아 둔 작은 아카이브입니다. 천천히 둘러보시고, 마음에 드는 이야기를 발견하셨으면 좋겠습니다. ♡</p>
+        <span class="absolute -left-[5px] top-4 w-2.5 h-2.5 rounded-[2px] rotate-45 border-l border-b border-slate-200 dark:border-archive-border bg-white dark:bg-archive-surface"></span>
       </div>
 
       <!-- 소개 영역 닫기 -->
@@ -254,11 +316,11 @@
           <div class="flex items-center gap-2.5">
             <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Archived Heavens</h2>
             <span id="current-month-badge" class="hidden text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-200/80 dark:bg-archive-card text-slate-600 dark:text-slate-300 border border-slate-300/60 dark:border-archive-border">
-              월간 조회수 집계중
+              월간 조회수 집계 중
             </span>
           </div>
           <p id="filter-status-text" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-            총 <span id="archive-total-count">n</span>개의 캐릭터와 스토리를 확인해보세요!
+            총 <span id="archive-total-count">n</span>개의 캐릭터와 스토리를 확인해 보세요!
           </p>
         </div>
 
@@ -325,7 +387,7 @@
     <section id="collection-view" class="hidden">
       <div class="mb-6">
         <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">세계관 모아 보기</h2>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">두 개 이상의 플롯이 공유하는 세계관만 묶어서 보여드려요. 세계관 제목을 누르면 설명과 플롯을 한 번에 볼 수 있습니다.</p>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">두 개 이상의 플롯이 공유하는 세계관만 묶어서 보여 드려요. 세계관 제목을 누르면 설명과 플롯을 한 번에 볼 수 있습니다.</p>
       </div>
       <div id="collection-list" class="space-y-6"></div>
     </section>
@@ -375,16 +437,15 @@
                   <ellipse cx="300" cy="205" rx="52" ry="16" /><ellipse cx="328" cy="194" rx="30" ry="15" /><ellipse cx="274" cy="196" rx="24" ry="12" />
                   <ellipse cx="200" cy="290" rx="60" ry="18" />
                 </g>
-                <path class="anim-trail" d="M30 270 C120 250 200 190 330 60" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 8" />
+                <path class="anim-trail" d="M-40 292 C120 308 190 120 440 -50" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 9" />
+                <!-- 종이비행기: 왼쪽 아래 → 오른쪽 위 대각선 비행 -->
+                <g class="anim-plane">
+                  <path d="M24 0 L-16 -13 L-6 0 Z" fill="#ffffff"/>
+                  <path d="M24 0 L-6 0 L-16 13 Z" fill="#dfe5ff"/>
+                  <path d="M-6 0 L-13 9 L-1 3 Z" fill="#a5b4fc"/>
+                  <path d="M24 0 L-6 0" stroke="#b6c0f0" stroke-width="0.8" fill="none"/>
+                </g>
               </svg>
-              <!-- 종이비행기 -->
-              <div class="anim-plane absolute left-0 bottom-8" style="width:72px;height:72px;">
-                <svg viewBox="0 0 64 64" class="w-full h-full drop-shadow-lg" aria-hidden="true">
-                  <path d="M4 30 L60 6 L40 58 L30 38 Z" fill="#ffffff" />
-                  <path d="M4 30 L30 38 L60 6 Z" fill="#e0e7ff" />
-                  <path d="M30 38 L40 58 L36 34 Z" fill="#a5b4fc" />
-                </svg>
-              </div>
               <!-- 감사 메시지 -->
               <div class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center px-4">
                 <div class="anim-heart inline-block">
@@ -437,6 +498,7 @@
      * - tags: 해시태그 배열 ('#' 기호는 제외하고 단어만 적으면 자동으로 #이 붙습니다)
      * - worldbuilding: 세계관 소개 문단 (줄바꿈이 필요하면 \n\n 사용)
      * - characters: 등장인물 배열 (image: 1:1 캐릭터 이미지 경로, name: 이름, role: 키워드/직책, desc: 상세 성격 및 서사)
+     * - persona: 추천 페르소나 { name: 이름, role: 한 줄 소개, desc: 설정 설명 } (사진 없음, 지우면 칸이 사라집니다)
      * - creatorNote: 제작자 여담 및 비하인드 스토리
      */
     const PLOTS_DATA = [
@@ -447,9 +509,9 @@
         createdAt: '2026-08-12',
         thumbnail: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
         title: '백야의 태엽장치 (Clockwork White Night)',
-        subtitle: '해가 지지 않는 증기 도시에서 멈춰버린 심장을 고치는 시계공의 이야기',
+        subtitle: '해가 지지 않는 증기 도시에서 멈춰 버린 심장을 고치는 시계공의 이야기',
         tags: ['스팀펑크', '판타지', '버디물', '시계공', '구원서사'],
-        worldbuilding: `300년 전 발생한 '태양 정지 현상' 이후, 대륙 북부의 거대 도시 아스테리아는 영원한 백야 속에 갇혔습니다. 밤이 사라진 대신 지열과 증기 기관이 문명을 지탱하며, 상류층은 인공 암막 돔 아래에서 영생을 누리고 하층민은 끝없는 낮의 열기 속에서 살아갑니다.\n\n이곳에서는 인간의 감정과 기억을 태엽장치(에테르 코어)로 치환하여 수명을 연장하는 기술이 발달해 있습니다. 하지만 코어가 마모될수록 사람은 가장 소중했던 기억부터 하나씩 잃어가게 됩니다.`,
+        worldbuilding: `300년 전 발생한 '태양 정지 현상' 이후, 대륙 북부의 거대 도시 아스테리아는 영원한 백야 속에 갇혔습니다. 밤이 사라진 대신 지열과 증기 기관이 문명을 지탱하며, 상류층은 인공 암막 돔 아래에서 영생을 누리고 하층민은 끝없는 낮의 열기 속에서 살아갑니다.\n\n이곳에서는 인간의 감정과 기억을 태엽장치(에테르 코어)로 치환하여 수명을 연장하는 기술이 발달해 있습니다. 하지만 코어가 마모될수록 사람은 가장 소중했던 기억부터 하나씩 잃어 가게 됩니다.`,
         characters: [
           {
             name: '카엘른 베르너 (Kaelen Werner)',
@@ -464,6 +526,7 @@
             desc: '하층구 폐기장에서 카엘른이 발견한 구형 오토마타. 자신의 이름 외에는 모든 데이터가 잠겨 있으나, 도시의 심장부인 중앙 시계탑에 대한 알 수 없는 그리움을 품고 있습니다.'
           }
         ],
+        persona: { name: '리나 아델 (Lina Adel)', role: '돔 도시의 기록관 견습생', desc: '상류층 거주 구역에서 자란 20대 초반의 견습 기록관. 어릴 적 기억 일부를 코어에 맡긴 뒤 이유 모를 빈자리를 느끼고, 잃어버린 조각을 찾아 카엘른의 작업장을 몰래 찾아옵니다. 호기심이 많고 겁이 없는 성격입니다.' },
         creatorNote: '처음에는 단순히 "밤이 없는 도시에서 불면증을 앓는 시계공"이라는 이미지에서 출발한 플롯입니다. 두 주인공이 서로의 잃어버린 조각을 맞추며 비로소 첫 번째 밤(휴식)을 맞이하는 엔딩을 구상하며 짰습니다.'
       },
       {
@@ -490,6 +553,7 @@
             desc: '바닷물에 번져 지워진 잉크를 달빛으로 복원하는 능력을 지닌 소녀. 말수가 적고 조용하지만 편지 속에 담긴 감정의 온도를 누구보다 정확히 읽어냅니다.'
           }
         ],
+        persona: { name: '서도윤', role: '이제 막 도착한 신입 우체부', desc: '갑작스러운 사고로 눈을 감은 뒤, 정신을 차려 보니 해저의 우체국에 서 있던 신입. 아직 자신의 죽음이 낯설고, 끝내 부치지 못한 편지 한 통이 마음에 걸려 있습니다. 윤해원의 후임으로 배정됩니다.' },
         creatorNote: '비 오는 날 새벽에 떠오른 설정입니다. 같은 세계관의 <경계선의 탐정 사무소>와 동일한 영계 법칙을 공유하고 있어, 가끔 서울의 탐정단이 의뢰한 유실물이 심해 우체국으로 흘러들어오기도 합니다.'
       },
       {
@@ -507,16 +571,17 @@
             name: '에블린 드 발렌티아',
             role: '냉철한 계산의 변경 백작 영애',
             image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=80',
-            desc: '우아한 미소 뒤에 칼 같은 주판알을 숨긴 전략가. 감정보다 숫자를 신뢰하며, 악마조차 합법적인 근로 계약으로 부려 먹는 대담함을 지녔습니다.'
+            desc: '우아한 미소 뒤에 칼 같은 주판알을 숨긴 전략가. 감정보다 숫자를 신뢰하며, 악마조차 합법적인 근로 계약으로 부려먹는 대담함을 지녔습니다.'
           },
           {
             name: '아스모데우스 (가명: 루시안)',
             role: '백작가 수석 집사로 위장한 대악마',
             image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80',
-            desc: '수천 년간 인간의 탐욕을 수집해 왔으나, 자신에게 최저시급과 야근 수당 조항을 들이민 에블린에게 흥미를 느껴 자발적으로 집사 노릇을 시작합니다.'
+            desc: '수천 년간 인간의 탐욕을 수집해 왔으나, 자신에게 최저 시급과 야근 수당 조항을 들이민 에블린에게 흥미를 느껴 자발적으로 집사 노릇을 시작합니다.'
           }
         ],
-        creatorNote: '진지한 다크 판타지 설정에 티키타카가 살아있는 오피스/경영물 느낌을 섞어보고 싶었습니다. 두 사람이 서로를 이용해 먹으려다 결국 가장 든든한 공범이 되는 과정이 핵심 포인트입니다.'
+        persona: { name: '레온 카스티유', role: '금융 길드의 젊은 감사관', desc: '몰락 직전인 백작가의 장부를 조사하러 파견된 길드의 후계자. 에블린과 루시안의 수상한 동업을 의심하면서도, 숫자 뒤에 숨은 사람을 읽어내는 눈을 가졌습니다.' },
+        creatorNote: '진지한 다크 판타지 설정에 티키타카가 살아 있는 오피스/경영물 느낌을 섞어 보고 싶었습니다. 두 사람이 서로를 이용해 먹으려다 결국 가장 든든한 공범이 되는 과정이 핵심 포인트입니다.'
       },
       {
         id: 'plot-4',
@@ -527,13 +592,13 @@
         title: '궤도 밖의 온실 (Orbital Greenhouse)',
         subtitle: '멸망한 지구를 공전하는 마지막 우주 정거장에서 식물을 키우는 소년과 안드로이드',
         tags: ['SF', '포스트아포칼립스', '우주', '감성', '2인극'],
-        worldbuilding: `지구가 기상이변으로 거주 불능 상태가 된 지 200년 후, 인류는 외우주 이주선을 타고 떠났습니다. 하지만 연료 부족으로 남겨진 구형 생물학 연구 정거장 '에덴-09'에는 멸종 위기 식물 종자들과 한 명의 관리인만이 남아 있습니다.\n\n광활한 무중력의 어둠 속에서 푸른 잎사귀를 피워내는 것이 이들의 유일한 하루 일과입니다.`,
+        worldbuilding: `지구가 기상이변으로 거주 불능 상태가 된 지 200년 후, 인류는 외우주 이주선을 타고 떠났습니다. 하지만 연료 부족으로 남겨진 구형 생물학 연구 정거장 '에덴-09'에는 멸종 위기 식물 종자들과 한 명의 관리인만이 남아 있습니다.\n\n광활한 무중력의 어둠 속에서 푸른 잎사귀를 피워 내는 것이 이들의 유일한 하루 일과입니다.`,
         characters: [
           {
             name: '노아 (Noah)',
             role: '에덴-09 정거장의 마지막 식물학자',
             image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80',
-            desc: '평생 흙을 밟아본 적 없지만 누구보다 지구의 숲을 동경하는 소년. 매일 정거장 유리창 너머 푸른 별을 바라보며 식물들에게 이름을 붙여줍니다.'
+            desc: '평생 흙을 밟아 본 적 없지만 누구보다 지구의 숲을 동경하는 소년. 매일 정거장 유리창 너머 푸른 별을 바라보며 식물들에게 이름을 붙여 줍니다.'
           },
           {
             name: '아이리스 (IRIS-04)',
@@ -542,6 +607,7 @@
             desc: '원래는 단순 농업 지원 기체였으나, 노아와 수십 년을 함께 보내며 감정의 알고리즘을 학습하게 된 안드로이드. 노아의 건강 상태를 최우선으로 여깁니다.'
           }
         ],
+        persona: { name: '하루 (Haru)', role: '불시착한 마지막 이주선의 승무원', desc: '보급 캡슐을 타고 에덴-09에 불시착해 노아와 아이리스의 고요한 일상에 처음으로 낯선 목소리를 더하는 인물. 식물은 잘 모르지만 배우는 속도가 빠릅니다.' },
         creatorNote: '등장인물을 단 두 명으로 압축하여 고요하고 서정적인 밀도를 높이고 싶었던 작품입니다. 배경 음악으로 잔잔한 피아노 선율이 어울리는 분위기를 상상하며 집필했습니다.'
       },
       {
@@ -551,9 +617,9 @@
         createdAt: '2026-12-01',
         thumbnail: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80',
         title: '경계선의 탐정 사무소',
-        subtitle: '낮에는 평범한 흥신소, 밤에는 요괴들의 분실물을 찾아주는 경계인 탐정단',
+        subtitle: '낮에는 평범한 흥신소, 밤에는 요괴들의 분실물을 찾아 주는 경계인 탐정단',
         tags: ['동양풍판타지', '오컬트', '사건물', '퇴마', '개그약간'],
-        worldbuilding: `현대 서울의 오래된 한옥 골목 끝자락, 해가 지고 어스름이 내리는 '밤의 경계선(개와 늑대의 시간)'에만 간판이 바뀌는 사무소가 있습니다.\n\n인간과 이계(異界)의 존재가 뒤섞여 살아가는 도시에서, 도깨비의 잃어버린 방망이부터 구미호의 여우구슬까지 기묘한 의뢰만을 전문으로 해결하는 해결사들의 이야기입니다.`,
+        worldbuilding: `현대 서울의 오래된 한옥 골목 끝자락, 해가 지고 어스름이 내리는 '밤의 경계선(개와 늑대의 시간)'에만 간판이 바뀌는 사무소가 있습니다.\n\n인간과 이계(異界)의 존재가 뒤섞여 살아가는 도시에서, 도깨비의 잃어버린 방망이부터 구미호의 여우 구슬까지 기묘한 의뢰만을 전문으로 해결하는 해결사들의 이야기입니다.`,
         characters: [
           {
             name: '백무영',
@@ -565,9 +631,10 @@
             name: '강채린',
             role: '귀신을 보는 눈을 가진 신입 조사원',
             image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=80',
-            desc: '남다른 영안(靈眼) 때문에 평범한 직장을 구하지 못하다가 백무영에게 스카우트된 사회초년생. 꼼꼼한 성격으로 사무소의 살림과 추리를 도맡습니다.'
+            desc: '남다른 영안(靈眼) 때문에 평범한 직장을 구하지 못하다가 백무영에게 스카우트된 사회 초년생. 꼼꼼한 성격으로 사무소의 살림과 추리를 도맡습니다.'
           }
         ],
+        persona: { name: '한서진', role: '의뢰를 들고 찾아온 평범한 직장인', desc: '야근 후 귀가하던 길에 잃어버린 물건 하나를 따라 경계선 골목에 들어서게 된 의뢰인. 처음에는 귀신도 요괴도 믿지 않지만, 백무영의 사무소에서 자기 분실물에 얽힌 사연을 알게 됩니다.' },
         creatorNote: '한국적인 설화 요소와 현대 도시 탐정물을 결합해 보고 싶었습니다. <심해 우체국 0번지>와 같은 세계관의 지상 지부 느낌으로 설정해 두었습니다.'
       }
     ];
@@ -575,7 +642,7 @@
     /**
      * [세계관 설명 데이터]
      * - 키: 플롯의 universe 이름과 정확히 같게 적어주세요.
-     * - description: 세계관 전체 소개 (줄바꿈은 \n\n). 비워두면 해당 세계관 첫 플롯의 worldbuilding이 대신 표시됩니다.
+     * - description: 세계관 전체 소개 (줄바꿈은 \n\n). 비워 두면 해당 세계관 첫 플롯의 worldbuilding이 대신 표시됩니다.
      */
     const UNIVERSES_DATA = {
       '증기와 태엽의 연대기': {
@@ -588,7 +655,7 @@
         description: `마법과 자본주의가 결합한 제국. 마력조차 금융 상품으로 거래되고, 귀족 가문의 힘은 작위보다 장부의 숫자에서 나옵니다.\n\n전쟁으로 쌓인 막대한 부채, 금서고에 봉인된 악마, 계약서 한 줄이 목숨보다 무거운 세계에서 두뇌 싸움과 거래가 이야기를 이끕니다.`
       },
       '에덴-09 외우주 궤도': {
-        description: `기상이변으로 지구가 거주 불능이 된 지 200년. 인류는 외우주로 떠났고, 지구 궤도에는 멸종 위기 식물 종자를 보관하던 구형 연구 정거장 '에덴-09'만 남았습니다.\n\n무중력의 어둠 속에서 푸른 잎사귀를 피워내는 일이 남겨진 이들의 하루입니다. 고요하고 서정적인 포스트 아포칼립스 세계관입니다.`
+        description: `기상이변으로 지구가 거주 불능이 된 지 200년. 인류는 외우주로 떠났고, 지구 궤도에는 멸종 위기 식물 종자를 보관하던 구형 연구 정거장 '에덴-09'만 남았습니다.\n\n무중력의 어둠 속에서 푸른 잎사귀를 피워 내는 일이 남겨진 이들의 하루입니다. 고요하고 서정적인 포스트 아포칼립스 세계관입니다.`
       }
     };
 
@@ -613,7 +680,6 @@
     const popupTitle = document.getElementById('popup-title');
     const popupMessage = document.getElementById('popup-message');
     const popupCloseBtn = document.getElementById('popup-close-btn');
-    const popupProgress = document.getElementById('popup-progress');
 
     let popupTimer = null;
     let currentSearchQuery = '';
@@ -775,23 +841,14 @@
       popupTitle.textContent = title;
       popupMessage.textContent = message;
 
-      // 프로그레스 바 애니메이션 리셋
-      popupProgress.style.transition = 'none';
-      popupProgress.style.width = '100%';
-
       // 팝업 표시
       popupOverlay.classList.remove('hidden');
       popupOverlay.classList.add('flex');
 
-      // 다음 프레임에 등장 애니메이션 및 3초 바 줄어들기 시작
+      // 다음 프레임에 등장 애니메이션 시작
       requestAnimationFrame(() => {
         popupBox.classList.remove('scale-95', 'opacity-0');
         popupBox.classList.add('scale-100', 'opacity-100');
-
-        requestAnimationFrame(() => {
-          popupProgress.style.transition = 'width 3000ms linear';
-          popupProgress.style.width = '0%';
-        });
       });
 
       // 3초(3000ms) 후 자동 닫힘
@@ -845,10 +902,10 @@
         filterStatusText.innerHTML = `<span class="font-semibold text-indigo-500">"${escapeHtml(searchQuery)}"</span> 검색 결과${typeText ? ' (' + typeText + ')' : ''}: 총 <span class="font-bold">${plots.length}</span>개의 플롯`;
         resetFilterBtn.classList.remove('hidden');
       } else if (typeText) {
-        filterStatusText.textContent = `${typeText} 모아보는 중 · 총 ${plots.length}개`;
+        filterStatusText.textContent = `${typeText} 모아 보는 중 · 총 ${plots.length}개`;
         resetFilterBtn.classList.remove('hidden');
       } else {
-        filterStatusText.textContent = `총 ${plots.length}개의 캐릭터와 스토리를 확인해보세요!`;
+        filterStatusText.textContent = `총 ${plots.length}개의 캐릭터와 스토리를 확인해 보세요!`;
         resetFilterBtn.classList.add('hidden');
       }
 
@@ -995,6 +1052,21 @@
         </div>
       `).join('');
 
+      // 추천 페르소나 칸 (캐릭터 소개 아래, 사진 없음)
+      const personaHtml = plot.persona ? `
+          <section>
+            <div class="flex items-center gap-2.5 mb-4">
+              <span class="w-1.5 h-6 rounded-full bg-emerald-500"></span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">추천 페르소나</h3>
+            </div>
+            <div class="p-5 sm:p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/25">
+              <div class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 mb-1.5">${escapeHtml(plot.persona.role)}</div>
+              <h4 class="text-lg font-bold text-slate-900 dark:text-white">${escapeHtml(plot.persona.name)}</h4>
+              <p class="mt-2 text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(plot.persona.desc)}</p>
+            </div>
+          </section>
+      ` : '';
+
       detailContent.innerHTML = `
         <!-- 1. 상단 헤더 영역: 1:1 썸네일 + 소속 세계관 + 플롯 제목 + 소제목 + 태그(#) -->
         <div class="p-6 sm:p-10 border-b border-slate-200 dark:border-archive-border bg-gradient-to-b from-slate-50 to-white dark:from-archive-card/60 dark:to-archive-surface">
@@ -1083,7 +1155,7 @@
               ${charactersHtml}
             </div>
           </section>
-
+${personaHtml}
           <!-- 섹션 C: 제작자 여담 -->
           <section>
             <div class="flex items-center gap-2.5 mb-4">
@@ -1429,7 +1501,7 @@
     //
     // ※ 이 파일은 서버가 없는 정적 HTML이라, 건의 내용은 '전송한 사람의 브라우저(localStorage)'에 저장됩니다.
     //   다른 이용자의 건의를 내 쪽에서 받아보려면 아래 SUGGEST_ENDPOINT에
-    //   외부 수신 주소(Google Apps Script 웹앱, Formspree 등)를 넣어주세요. (비워두면 사용 안 함)
+    //   외부 수신 주소(Google Apps Script 웹앱, Formspree 등)를 넣어주세요. (비워 두면 사용 안 함)
     // =========================================================================
     const SUGGEST_KEY = 'plot_archive_suggestions_v1';
     const ADMIN_PASSWORD = 'urmy1004';
