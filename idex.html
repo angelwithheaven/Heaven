@@ -994,7 +994,7 @@
 
                 <span class="inline-flex items-center text-xs font-semibold px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 border border-indigo-500/20">${typeLabel(plot.type)} 플롯</span>
 
-                <!-- 월간 조회수 & 등록일 표시 -->
+                <!-- 월간 조회수 표시 -->
                 <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-archive-card text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-archive-border">
                   <svg class="w-3.5 h-3.5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -1003,9 +1003,6 @@
                   <span>조회수 ${updatedViewCount}</span>
                 </span>
 
-                <span class="text-xs text-slate-400 dark:text-slate-500">
-                  등록일 ${escapeHtml(plot.createdAt)}
-                </span>
               </div>
 
               <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight leading-snug">
