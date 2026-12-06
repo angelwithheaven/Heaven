@@ -18,13 +18,39 @@
             sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'],
           },
           colors: {
+            slate: {
+              50: '#F4F2EA',
+              100: '#E9E7DF',
+              200: '#D9D8D0',
+              300: '#C4C5C3',
+              400: '#A8B1BE',
+              500: '#8290A4',
+              600: '#536A8A',
+              700: '#405875',
+              800: '#304761',
+              900: '#26364F',
+              950: '#172338',
+            },
+            cobalt: {
+              50: '#EFF2F7',
+              100: '#DCE3ED',
+              200: '#C1CCDC',
+              300: '#A8B1BE',
+              400: '#7E91AC',
+              500: '#536A8A',
+              600: '#435A79',
+              700: '#364B68',
+              800: '#2C3E59',
+              900: '#26364F',
+              950: '#172338',
+            },
             archive: {
-              bg: '#0f1115',
-              surface: '#181b21',
-              card: '#1f232b',
-              border: '#2d323e',
-              accent: '#818cf8',
-              accentHover: '#6366f1',
+              bg: '#172338',
+              surface: '#26364F',
+              card: '#304761',
+              border: '#405875',
+              accent: '#536A8A',
+              accentHover: '#435A79',
             }
           }
         }
@@ -33,7 +59,7 @@
   </script>
   <style>
 
-    .sky-scene { background: linear-gradient(to top, #fbcfe8 0%, #c7d2fe 45%, #1e1b4b 100%); }
+    .sky-scene { background: linear-gradient(to top, #A8B1BE 0%, #536A8A 48%, #26364F 100%); }
     @keyframes plane-flight {
       0.0% { transform: translate(-40.0px,292.0px) rotate(6.2deg) scale(1.150); opacity:0.00; }
       4.0% { transform: translate(-35.2px,292.7px) rotate(8.9deg) scale(1.143); opacity:0.57; }
@@ -62,7 +88,7 @@
       96.0% { transform: translate(432.6px,-44.7px) rotate(-34.0deg) scale(0.583); opacity:0.29; }
       100.0% { transform: translate(440.0px,-50.0px) rotate(-37.0deg) scale(0.550); opacity:0.00; }
     }
-    .eq i { display: block; width: 3px; height: 100%; background: #f59e0b; border-radius: 2px; transform-origin: bottom; animation: eq 1s ease-in-out infinite; }
+    .eq i { display: block; width: 3px; height: 100%; background: #536A8A; border-radius: 2px; transform-origin: bottom; animation: eq 1s ease-in-out infinite; }
     .eq i:nth-child(2) { animation-delay: .2s; }
     .eq i:nth-child(3) { animation-delay: .4s; }
     @keyframes eq { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
@@ -88,7 +114,7 @@
     .anim-scene { animation: scene-fade 5s linear forwards; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-archive-bg dark:text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white transition-colors duration-300 min-h-screen flex flex-col">
+<body class="bg-slate-50 text-slate-900 dark:bg-archive-bg dark:text-slate-100 font-sans antialiased selection:bg-cobalt-500 selection:text-white transition-colors duration-300 min-h-screen flex flex-col">
 
   <div id="custom-popup-overlay" class="fixed inset-0 z-50 hidden items-center justify-center px-4 pointer-events-none">
     <div id="custom-popup-box" class="pointer-events-auto relative w-full max-w-sm rounded-2xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border shadow-2xl p-6 transform scale-95 opacity-0 transition-all duration-300">
@@ -99,7 +125,7 @@
       </button>
 
       <div class="flex items-start gap-3.5 pr-6">
-        <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-500 dark:text-indigo-400 flex items-center justify-center mt-0.5">
+        <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-cobalt-500/15 text-cobalt-500 dark:text-cobalt-400 flex items-center justify-center mt-0.5">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
           </svg>
@@ -123,25 +149,25 @@
     <nav class="flex-1 overflow-y-auto p-3 space-y-1.5">
       <button type="button" id="menu-theme" class="w-full flex items-center justify-between gap-3 px-4 py-3.5 rounded-xl text-left text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-archive-card transition">
         <span class="flex items-center gap-3">
-          <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+          <svg class="w-5 h-5 text-cobalt-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
           밝기 조절
         </span>
         <span id="theme-state-label" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-archive-card text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-archive-border">다크</span>
       </button>
       <button type="button" id="menu-universes" class="w-full flex items-center gap-3 px-4 py-3.5 rounded-xl text-left text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-archive-card transition">
-        <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+        <svg class="w-5 h-5 text-cobalt-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
         세계관 모아 보기
       </button>
       <button type="button" id="menu-story" class="w-full flex items-center gap-3 px-4 py-3.5 rounded-xl text-left text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-archive-card transition">
-        <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+        <svg class="w-5 h-5 text-cobalt-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
         스토리만 보기
       </button>
       <button type="button" id="menu-character" class="w-full flex items-center gap-3 px-4 py-3.5 rounded-xl text-left text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-archive-card transition">
-        <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+        <svg class="w-5 h-5 text-cobalt-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
         캐릭터만 보기
       </button>
       <button type="button" id="menu-suggest" class="w-full flex items-center gap-3 px-4 py-3.5 rounded-xl text-left text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-archive-card transition">
-        <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg>
+        <svg class="w-5 h-5 text-cobalt-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg>
         건의 사항
       </button>
     </nav>
@@ -150,11 +176,11 @@
   <div id="pw-overlay" class="fixed inset-0 z-[60] hidden items-center justify-center px-4 bg-black/60">
     <div class="w-full max-w-xs rounded-2xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border shadow-2xl p-6">
       <h3 class="text-base font-bold text-slate-900 dark:text-white">비밀번호</h3>
-      <input type="password" id="pw-input" autocomplete="off" class="mt-3 w-full px-4 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-surface border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+      <input type="password" id="pw-input" autocomplete="off" class="mt-3 w-full px-4 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-surface border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-cobalt-500" />
       <p id="pw-error" class="mt-2 text-xs text-rose-500 hidden">비밀번호가 일치하지 않습니다.</p>
       <div class="mt-4 flex justify-end gap-2">
         <button type="button" id="pw-cancel" class="px-4 py-2 text-sm font-semibold rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/60 transition">취소</button>
-        <button type="button" id="pw-ok" class="px-4 py-2 text-sm font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition">확인</button>
+        <button type="button" id="pw-ok" class="px-4 py-2 text-sm font-semibold rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white transition">확인</button>
       </div>
     </div>
   </div>
@@ -167,11 +193,11 @@
             ANGEL.ARCHIVE
           </h1>
           <span class="mt-1 text-[10px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-slate-400 block">
-            ORIGINAL UNIVERSE BY <a href="https://litychat.com/share/user/fe6d69dc-eecb-4b2b-8f06-99e3fcca302f" target="_blank" rel="noopener noreferrer" class="font-black text-indigo-500 dark:text-indigo-400 hover:opacity-75 transition underline-offset-4 hover:underline" onclick="event.stopPropagation()">@BEMYANGEL</a>
+            ORIGINAL UNIVERSE BY <a href="https://litychat.com/share/user/fe6d69dc-eecb-4b2b-8f06-99e3fcca302f" target="_blank" rel="noopener noreferrer" class="font-black text-cobalt-500 dark:text-cobalt-400 hover:opacity-75 transition underline-offset-4 hover:underline" onclick="event.stopPropagation()">@BEMYANGEL</a>
           </span>
         </button>
 
-        <button type="button" id="more-btn-mobile" aria-label="더보기 메뉴 열기" class="more-btn md:hidden inline-flex flex-shrink-0 items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-300 hover:border-indigo-500 transition">
+        <button type="button" id="more-btn-mobile" aria-label="더보기 메뉴 열기" class="more-btn md:hidden inline-flex flex-shrink-0 items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-300 hover:border-cobalt-500 transition">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
           <span class="text-sm font-semibold">더보기</span>
         </button>
@@ -184,21 +210,21 @@
             id="search-input"
             placeholder="캐릭터, 스토리, 세계관, #태그 검색..."
             autocomplete="off"
-            class="w-full pl-4 pr-20 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-surface border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition"
+            class="w-full pl-4 pr-20 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-surface border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-500 focus:border-transparent transition"
           />
           <button type="button" id="search-clear-btn" aria-label="검색어 지우기" class="hidden absolute right-11 p-1 text-slate-400 hover:text-slate-600 dark:hover:text-white">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
-          <button type="submit" aria-label="검색" class="absolute right-1.5 p-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition">
+          <button type="submit" aria-label="검색" class="absolute right-1.5 p-2 rounded-lg bg-cobalt-600 hover:bg-cobalt-500 text-white transition">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
             </svg>
           </button>
         </form>
 
-        <button type="button" id="more-btn-desktop" aria-label="더보기 메뉴 열기" class="more-btn hidden md:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-300 hover:border-indigo-500 transition">
+        <button type="button" id="more-btn-desktop" aria-label="더보기 메뉴 열기" class="more-btn hidden md:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-300 hover:border-cobalt-500 transition">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
           <span class="text-sm font-semibold">더보기</span>
         </button>
@@ -210,7 +236,7 @@
 
     <section id="creator-note" aria-label="크리에이터 소개" class="relative mb-8 sm:mb-10 flex items-center gap-3 sm:gap-4">
       <div class="relative flex-shrink-0 w-9 h-9 sm:w-10 sm:h-10 mx-4 sm:mx-5">
-        <div class="relative z-10 w-full h-full rounded-full overflow-hidden border border-indigo-300/40 dark:border-indigo-300/25 bg-slate-100 dark:bg-archive-surface shadow-inner"></div>
+        <div class="relative z-10 w-full h-full rounded-full overflow-hidden border border-cobalt-300/40 dark:border-cobalt-300/25 bg-slate-100 dark:bg-archive-surface shadow-inner"></div>
         <span class="absolute -top-2 -right-2 z-20 text-base sm:text-lg leading-none drop-shadow-sm" aria-hidden="true">🪽</span>
       </div>
 
@@ -239,7 +265,7 @@
         </div>
 
         <div class="flex items-center gap-2.5 self-start sm:self-auto">
-          <button type="button" id="reset-filter-btn" class="hidden text-xs sm:text-sm font-medium px-3.5 py-2 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 hover:bg-indigo-500/25 transition">
+          <button type="button" id="reset-filter-btn" class="hidden text-xs sm:text-sm font-medium px-3.5 py-2 rounded-xl bg-cobalt-500/15 text-cobalt-600 dark:text-cobalt-400 hover:bg-cobalt-500/25 transition">
             전체 목록 보기
           </button>
 
@@ -247,7 +273,7 @@
             <label for="sort-select" class="sr-only">정렬 기준 선택</label>
             <select
               id="sort-select"
-              class="appearance-none pl-3.5 pr-9 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-200 hover:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition cursor-pointer shadow-sm"
+              class="appearance-none pl-3.5 pr-9 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-200 hover:border-cobalt-500 focus:outline-none focus:ring-2 focus:ring-cobalt-500 transition cursor-pointer shadow-sm"
             >
               <option value="alphabetical" selected>가나다순</option>
               <option value="newest">새로 추가된 순</option>
@@ -266,7 +292,7 @@
 
     <section id="detail-view" class="hidden">
       <div class="mb-6">
-        <button type="button" id="back-to-home-btn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-indigo-500 hover:text-indigo-500 transition shadow-sm">
+        <button type="button" id="back-to-home-btn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-cobalt-500 hover:text-cobalt-500 transition shadow-sm">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
           </svg>
@@ -280,7 +306,7 @@
 
     <section id="universe-view" class="hidden">
       <div class="mb-6">
-        <button type="button" id="universe-back-btn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-indigo-500 hover:text-indigo-500 transition shadow-sm">
+        <button type="button" id="universe-back-btn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-cobalt-500 hover:text-cobalt-500 transition shadow-sm">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
           뒤로
         </button>
@@ -304,20 +330,20 @@
           <div class="space-y-4 p-5 sm:p-6 rounded-2xl bg-white dark:bg-archive-surface border border-slate-200 dark:border-archive-border shadow-sm">
             <div>
               <label for="suggest-name" class="block text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1.5">작성자</label>
-              <input type="text" id="suggest-name" maxlength="20" value="무명의 천사" placeholder="무명의 천사" autocomplete="off" class="w-full px-4 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              <input type="text" id="suggest-name" maxlength="20" value="무명의 천사" placeholder="무명의 천사" autocomplete="off" class="w-full px-4 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-500" />
             </div>
             <div>
               <div class="flex items-center justify-between mb-1.5">
                 <label for="suggest-title" class="block text-xs font-semibold text-slate-500 dark:text-slate-400">제목</label>
                 <span id="suggest-title-count" class="text-[11px] text-slate-400">0 / 30</span>
               </div>
-              <input type="text" id="suggest-title" maxlength="30" placeholder="제목 (최대 30자)" autocomplete="off" class="w-full px-4 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              <input type="text" id="suggest-title" maxlength="30" placeholder="제목 (최대 30자)" autocomplete="off" class="w-full px-4 py-2.5 text-sm rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-500" />
             </div>
             <div>
               <label for="suggest-content" class="block text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1.5">내용</label>
-              <textarea id="suggest-content" rows="8" placeholder="건의하고 싶은 내용을 자유롭게 적어주세요!&#10;남겨주신 모든 내용은 bemyangel만 볼 수 있으니 안심하고 편하게 적어주세요." class="w-full px-4 py-3 text-sm rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-y leading-relaxed"></textarea>
+              <textarea id="suggest-content" rows="8" placeholder="건의하고 싶은 내용을 자유롭게 적어주세요!&#10;남겨주신 모든 내용은 bemyangel만 볼 수 있으니 안심하고 편하게 적어주세요." class="w-full px-4 py-3 text-sm rounded-xl bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-500 resize-y leading-relaxed"></textarea>
             </div>
-            <button type="button" id="suggest-submit-btn" class="w-full py-3 text-sm font-bold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition">전송</button>
+            <button type="button" id="suggest-submit-btn" class="w-full py-3 text-sm font-bold rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white transition">전송</button>
           </div>
         </div>
 
@@ -363,7 +389,7 @@
           <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">건의함</h2>
           <p id="inbox-count" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1"></p>
         </div>
-        <button type="button" id="inbox-exit-btn" class="text-sm font-semibold px-4 py-2 rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-200 hover:border-indigo-500 transition">나가기</button>
+        <button type="button" id="inbox-exit-btn" class="text-sm font-semibold px-4 py-2 rounded-xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border text-slate-700 dark:text-slate-200 hover:border-cobalt-500 transition">나가기</button>
       </div>
       <div id="inbox-list" class="space-y-3"></div>
     </section>
@@ -734,7 +760,7 @@
 
       const typeText = typeFilter !== 'all' ? `${typeLabel(typeFilter)}만` : '';
       if (searchQuery) {
-        filterStatusText.innerHTML = `<span class="font-semibold text-indigo-500">"${escapeHtml(searchQuery)}"</span> 검색 결과${typeText ? ' (' + typeText + ')' : ''}: 총 <span class="font-bold">${plots.length}</span>개의 플롯`;
+        filterStatusText.innerHTML = `<span class="font-semibold text-cobalt-500">"${escapeHtml(searchQuery)}"</span> 검색 결과${typeText ? ' (' + typeText + ')' : ''}: 총 <span class="font-bold">${plots.length}</span>개의 플롯`;
         resetFilterBtn.classList.remove('hidden');
       } else if (typeText) {
         filterStatusText.textContent = `${typeText} 모아 보는 중 · 총 ${plots.length}개`;
@@ -762,20 +788,20 @@
       const yt = parseYouTube(url);
       if (!yt) return '';
       return `
-        <div class="mt-5 pt-5 border-t border-amber-500/25">
+        <div class="mt-5 pt-5 border-t border-cobalt-500/25">
           <div class="flex items-center justify-between gap-3 mb-3">
             <span class="flex items-center gap-2.5 text-sm font-bold text-slate-800 dark:text-slate-100">
               <span class="eq flex items-end gap-[3px] h-4" aria-hidden="true"><i></i><i></i><i></i></span>
               ${escapeHtml(plot.musicTitle || '이 이야기와 어울리는 노래')}
             </span>
-            <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 text-xs font-semibold text-amber-600 dark:text-amber-400 hover:underline">YouTube에서 열기 ↗</a>
+            <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 text-xs font-semibold text-cobalt-600 dark:text-cobalt-400 hover:underline">YouTube에서 열기 ↗</a>
           </div>
           <div class="relative aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
             <button type="button" class="music-play group absolute inset-0 w-full h-full" data-id="${escapeHtml(yt.id)}" data-list="${escapeHtml(yt.list)}" aria-label="음악 재생">
               <img src="https://i.ytimg.com/vi/${encodeURIComponent(yt.id)}/hqdefault.jpg" alt="" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-500" />
               <span class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></span>
               <span class="absolute inset-0 flex items-center justify-center">
-                <span class="w-16 h-16 rounded-full bg-white/95 text-indigo-600 flex items-center justify-center shadow-2xl group-hover:scale-110 transition">
+                <span class="w-16 h-16 rounded-full bg-white/95 text-cobalt-600 flex items-center justify-center shadow-2xl group-hover:scale-110 transition">
                   <svg class="w-7 h-7 ml-1" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                 </span>
               </span>
@@ -787,7 +813,7 @@
     function createPlotCard(plot) {
     const viewCount = getPlotViewCount(plot.id);
         const card = document.createElement('article');
-        card.className = 'group cursor-pointer rounded-2xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-indigo-500/60 transition-all duration-300 flex flex-col';
+        card.className = 'group cursor-pointer rounded-2xl bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-cobalt-500/60 transition-all duration-300 flex flex-col';
         card.setAttribute('tabindex', '0');
         card.setAttribute('role', 'button');
         card.setAttribute('aria-label', `${plot.title} 상세 보기`);
@@ -807,7 +833,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
 
             <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
-              <span title="이 세계관 보기" class="card-universe-badge inline-flex items-center gap-1.5 text-[11px] font-bold tracking-tight text-white bg-indigo-600/90 hover:bg-indigo-500 backdrop-blur-md px-2.5 py-1 rounded-lg shadow-sm border border-indigo-400/30 truncate max-w-[75%]">
+              <span title="이 세계관 보기" class="card-universe-badge inline-flex items-center gap-1.5 text-[11px] font-bold tracking-tight text-white bg-cobalt-600/90 hover:bg-cobalt-500 backdrop-blur-md px-2.5 py-1 rounded-lg shadow-sm border border-cobalt-400/30 truncate max-w-[75%]">
                 <svg class="w-3 h-3 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
@@ -815,7 +841,7 @@
               </span>
 
               <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-white bg-black/55 backdrop-blur-md px-2.5 py-1 rounded-lg border border-white/15 flex-shrink-0" title="이번 달 누적 조회수">
-                <svg class="w-3.5 h-3.5 text-indigo-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <svg class="w-3.5 h-3.5 text-cobalt-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                   <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                 </svg>
@@ -833,7 +859,7 @@
 
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-indigo-500 transition line-clamp-1">
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-cobalt-500 transition line-clamp-1">
                 ${escapeHtml(plot.title)}
               </h3>
               <p class="mt-1.5 text-sm text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
@@ -877,7 +903,7 @@
       const siblingPlots = PLOTS_DATA.filter(item => item.universe === plot.universe && item.id !== plot.id);
 
       const tagsHtml = plot.tags.map(tag => `
-        <button type="button" data-tag="${escapeHtml(tag)}" class="detail-tag-btn text-xs sm:text-sm font-medium px-3 py-1.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 border border-indigo-500/20 hover:bg-indigo-500 hover:text-white transition">
+        <button type="button" data-tag="${escapeHtml(tag)}" class="detail-tag-btn text-xs sm:text-sm font-medium px-3 py-1.5 rounded-xl bg-cobalt-500/10 text-cobalt-600 dark:text-cobalt-300 border border-cobalt-500/20 hover:bg-cobalt-500 hover:text-white transition">
           #${escapeHtml(tag)}
         </button>
       `).join('');
@@ -895,7 +921,7 @@
             />
           </div>
           <div class="flex-1 text-center sm:text-left">
-            <div class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-md bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 mb-1.5">
+            <div class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-md bg-cobalt-500/15 text-cobalt-600 dark:text-cobalt-400 mb-1.5">
               ${escapeHtml(char.role)}
             </div>
             <h4 class="text-lg font-bold text-slate-900 dark:text-white">${escapeHtml(char.name)}</h4>
@@ -911,11 +937,11 @@
       const shortcutHtml = `
           <section>
             <div class="flex items-center gap-2.5 mb-4">
-              <span class="w-1.5 h-6 rounded-full bg-violet-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">단축어</h3>
             </div>
-            <div class="p-5 sm:p-6 rounded-2xl bg-violet-500/10 border border-violet-500/25">
-              <div class="inline-block text-sm font-bold px-3 py-1 rounded-lg bg-violet-500/15 text-violet-700 dark:text-violet-300 mb-2">/사과</div>
+            <div class="p-5 sm:p-6 rounded-2xl bg-cobalt-500/10 border border-cobalt-500/25">
+              <div class="inline-block text-sm font-bold px-3 py-1 rounded-lg bg-cobalt-500/15 text-cobalt-700 dark:text-cobalt-300 mb-2">/사과</div>
               <p class="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">캐릭터가 {{user}}에게 사과함.</p>
             </div>
           </section>
@@ -924,11 +950,11 @@
       const personaHtml = plot.persona ? `
           <section>
             <div class="flex items-center gap-2.5 mb-4">
-              <span class="w-1.5 h-6 rounded-full bg-emerald-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">추천 페르소나</h3>
             </div>
-            <div class="p-5 sm:p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/25">
-              <div class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 mb-1.5">${escapeHtml(plot.persona.role)}</div>
+            <div class="p-5 sm:p-6 rounded-2xl bg-cobalt-500/10 border border-cobalt-500/25">
+              <div class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-md bg-cobalt-500/15 text-cobalt-700 dark:text-cobalt-300 mb-1.5">${escapeHtml(plot.persona.role)}</div>
               <h4 class="text-lg font-bold text-slate-900 dark:text-white">${escapeHtml(plot.persona.name)}</h4>
               <p class="mt-2 text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(plot.persona.desc)}</p>
             </div>
@@ -942,7 +968,7 @@
               <div class="absolute top-3 left-3 z-10 flex flex-wrap gap-1.5">
                 <span class="text-[11px] font-semibold text-white bg-black/55 backdrop-blur-md px-2.5 py-1 rounded-lg border border-white/15">${typeLabel(plot.type)}</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-white bg-black/55 backdrop-blur-md px-2.5 py-1 rounded-lg border border-white/15" title="이번 달 누적 조회수">
-                  <svg class="w-3.5 h-3.5 text-indigo-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                  <svg class="w-3.5 h-3.5 text-cobalt-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
                   조회수 ${updatedViewCount}
                 </span>
               </div>
@@ -956,7 +982,7 @@
 
             <div class="flex-1 text-center md:text-left">
               <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 mb-3">
-                <button type="button" id="detail-universe-btn" data-universe="${escapeHtml(plot.universe)}" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-lg bg-indigo-600 text-white hover:bg-indigo-500 transition shadow-sm" title="이 세계관 설명과 플롯 보기">
+                <button type="button" id="detail-universe-btn" data-universe="${escapeHtml(plot.universe)}" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-lg bg-cobalt-600 text-white hover:bg-cobalt-500 transition shadow-sm" title="이 세계관 설명과 플롯 보기">
                   <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
@@ -980,7 +1006,7 @@
                 <div class="mt-5 pt-4 border-t border-slate-200/80 dark:border-archive-border/80 flex flex-col items-center md:items-start gap-2">
                   <span class="text-[11px] font-bold tracking-wider text-slate-400">같은 세계관 작품</span>
                   <div class="flex flex-wrap justify-center md:justify-start gap-2">
-                    ${siblingPlots.map(sib => `<button type="button" data-sibling-id="${escapeHtml(sib.id)}" class="sibling-plot-btn text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-indigo-600 dark:text-indigo-400 hover:border-indigo-500 transition">《${escapeHtml(sib.title)}》</button>`).join('')}
+                    ${siblingPlots.map(sib => `<button type="button" data-sibling-id="${escapeHtml(sib.id)}" class="sibling-plot-btn text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-archive-card border border-slate-200 dark:border-archive-border text-cobalt-600 dark:text-cobalt-400 hover:border-cobalt-500 transition">《${escapeHtml(sib.title)}》</button>`).join('')}
                   </div>
                 </div>` : ''}
             </div>
@@ -991,7 +1017,7 @@
 
           <section>
             <div class="flex items-center gap-2.5 mb-4">
-              <span class="w-1.5 h-6 rounded-full bg-indigo-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">세계관 소개</h3>
             </div>
             <div class="p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-archive-card/70 border border-slate-200/80 dark:border-archive-border">
@@ -1001,7 +1027,7 @@
 
           <section>
             <div class="flex items-center gap-2.5 mb-4">
-              <span class="w-1.5 h-6 rounded-full bg-indigo-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">캐릭터 소개</h3>
             </div>
             <div class="grid grid-cols-1 ${plot.characters.length > 1 ? 'lg:grid-cols-2' : ''} gap-4 sm:gap-5">
@@ -1010,7 +1036,7 @@
           </section>
           ${npcsHtml ? `<section>
             <div class="flex items-center gap-2.5 mb-4">
-              <span class="w-1.5 h-6 rounded-full bg-sky-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">NPC 소개</h3>
             </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">${npcsHtml}</div>
@@ -1019,10 +1045,10 @@ ${shortcutHtml}
           ${personaHtml}
           <section>
             <div class="flex items-center gap-2.5 mb-4">
-              <span class="w-1.5 h-6 rounded-full bg-amber-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">제작자 여담</h3>
             </div>
-            <div class="relative p-5 sm:p-6 rounded-2xl bg-amber-500/10 dark:bg-amber-500/10 border border-amber-500/25">
+            <div class="relative p-5 sm:p-6 rounded-2xl bg-cobalt-500/10 dark:bg-cobalt-500/10 border border-cobalt-500/25">
               <p class="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed whitespace-pre-line">${escapeHtml(plot.creatorNote)}</p>
               ${musicPlayerHtml(plot)}
             </div>
@@ -1226,9 +1252,9 @@ ${shortcutHtml}
       const content = document.getElementById('universe-content');
       content.innerHTML = `
         <article class="bg-white dark:bg-archive-surface border border-slate-200 dark:border-archive-border rounded-3xl overflow-hidden shadow-xl">
-          <div class="p-6 sm:p-10 bg-gradient-to-b from-indigo-500/10 to-transparent">
+          <div class="p-6 sm:p-10 bg-gradient-to-b from-cobalt-500/10 to-transparent">
             <div class="flex flex-wrap items-center gap-2 mb-3">
-              <span class="inline-flex items-center text-xs font-bold px-3 py-1 rounded-lg bg-indigo-600 text-white">세계관</span>
+              <span class="inline-flex items-center text-xs font-bold px-3 py-1 rounded-lg bg-cobalt-600 text-white">세계관</span>
               <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">플롯 ${plots.length}개</span>
             </div>
             <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight leading-snug">${escapeHtml(name)}</h2>
@@ -1238,7 +1264,7 @@ ${shortcutHtml}
           </div>
           <div class="p-6 sm:p-10 pt-2 sm:pt-4">
             <div class="flex items-center gap-2.5 mb-5">
-              <span class="w-1.5 h-6 rounded-full bg-indigo-500"></span>
+              <span class="w-1.5 h-6 rounded-full bg-cobalt-500"></span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">이 세계관의 플롯</h3>
             </div>
             <div id="universe-plots-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7"></div>
@@ -1264,12 +1290,12 @@ ${shortcutHtml}
 
       groups.forEach(g => {
         const box = document.createElement('div');
-        box.className = 'rounded-3xl border-2 border-indigo-500/30 bg-indigo-500/5 dark:bg-indigo-500/10 p-5 sm:p-6';
+        box.className = 'rounded-3xl border-2 border-cobalt-500/30 bg-cobalt-500/5 dark:bg-cobalt-500/10 p-5 sm:p-6';
         box.innerHTML = `
           <button type="button" class="collection-universe-btn w-full text-left group" data-universe="${escapeHtml(g.name)}">
             <div class="flex items-center justify-between gap-3">
-              <h3 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white group-hover:text-indigo-500 transition">${escapeHtml(g.name)}</h3>
-              <span class="flex-shrink-0 text-xs font-semibold text-indigo-600 dark:text-indigo-400">세계관 보기 →</span>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white group-hover:text-cobalt-500 transition">${escapeHtml(g.name)}</h3>
+              <span class="flex-shrink-0 text-xs font-semibold text-cobalt-600 dark:text-cobalt-400">세계관 보기 →</span>
             </div>
             <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2">${escapeHtml(getUniverseDescription(g.name).split('\n\n')[0])}</p>
           </button>
@@ -1279,14 +1305,14 @@ ${shortcutHtml}
         g.plots.forEach(plot => {
           const mini = document.createElement('button');
           mini.type = 'button';
-          mini.className = 'group flex items-center gap-3 p-3 rounded-2xl text-left bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border hover:border-indigo-500/60 hover:shadow-md transition';
+          mini.className = 'group flex items-center gap-3 p-3 rounded-2xl text-left bg-white dark:bg-archive-card border border-slate-200 dark:border-archive-border hover:border-cobalt-500/60 hover:shadow-md transition';
           mini.innerHTML = `
             <div class="w-16 h-16 flex-shrink-0 aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-archive-surface">
               <img src="${plot.thumbnail}" alt="${escapeHtml(plot.title)}" onerror="this.onerror=null; this.src='${getFallbackImage('PLOT')}';" class="w-full h-full object-cover" />
             </div>
             <div class="min-w-0 flex-1">
-              <span class="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-indigo-500/15 text-indigo-600 dark:text-indigo-300">${typeLabel(plot.type)}</span>
-              <h4 class="mt-1 text-sm font-bold text-slate-900 dark:text-white group-hover:text-indigo-500 transition truncate">${escapeHtml(plot.title)}</h4>
+              <span class="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-cobalt-500/15 text-cobalt-600 dark:text-cobalt-300">${typeLabel(plot.type)}</span>
+              <h4 class="mt-1 text-sm font-bold text-slate-900 dark:text-white group-hover:text-cobalt-500 transition truncate">${escapeHtml(plot.title)}</h4>
               <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-1">${escapeHtml(plot.subtitle)}</p>
             </div>
           `;
