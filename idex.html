@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PLOT ARCHIVE | 캐릭터 & 세계관 아카이브</title>
+  <title>ANGEL.ARCHIVE | Original Universe by Bemyangel</title>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Pretendard 대체용 Noto Sans KR & Inter -->
@@ -167,10 +167,12 @@
       <!-- 로고 & 테마 토글 영역 -->
       <div class="flex items-center justify-between">
         <button type="button" id="home-logo-btn" class="text-left group focus:outline-none">
-          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600 dark:text-indigo-400 block">ORIGINAL UNIVERSE</span>
           <h1 class="text-xl sm:text-2xl font-black tracking-tight text-slate-900 dark:text-white group-hover:text-indigo-500 transition">
-            PLOT ARCHIVE
+            ANGEL.ARCHIVE
           </h1>
+          <span class="mt-1 text-[10px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-slate-400 block">
+            ORIGINAL UNIVERSE BY <a href="https://litychat.com/share/user/fe6d69dc-eecb-4b2b-8f06-99e3fcca302f" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-500 transition underline-offset-4 hover:underline" onclick="event.stopPropagation()">BEMYANGEL</a>
+          </span>
         </button>
 
         <!-- 더보기 버튼 (모바일) -->
@@ -224,13 +226,13 @@
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
         <div>
           <div class="flex items-center gap-2.5">
-            <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">창작 플롯 목록</h2>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Archived Heavens</h2>
             <span id="current-month-badge" class="hidden text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-200/80 dark:bg-archive-card text-slate-600 dark:text-slate-300 border border-slate-300/60 dark:border-archive-border">
               월간 조회수 집계중
             </span>
           </div>
           <p id="filter-status-text" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-            카드를 클릭하면 세계관과 캐릭터 상세 설정을 확인할 수 있습니다.
+            총 <span id="archive-total-count">n</span>개의 캐릭터와 스토리를 확인해보세요!
           </p>
         </div>
 
@@ -1575,6 +1577,8 @@
     // 초기 렌더링 실행
     window.addEventListener('DOMContentLoaded', () => {
       const monthStr = getCurrentYearMonth();
+      const archiveTotalCount = document.getElementById('archive-total-count');
+      if (archiveTotalCount) archiveTotalCount.textContent = PLOTS_DATA.length;
       if (currentMonthBadge) {
         currentMonthBadge.textContent = `${monthStr} 월간 집계`;
       }
