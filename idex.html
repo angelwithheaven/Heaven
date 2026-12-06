@@ -908,6 +908,19 @@
       const charactersHtml = plot.characters.map(charCard).join('');
       const npcsHtml = (plot.npcs || []).map(charCard).join('');
 
+      const shortcutHtml = `
+          <section>
+            <div class="flex items-center gap-2.5 mb-4">
+              <span class="w-1.5 h-6 rounded-full bg-violet-500"></span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">단축어</h3>
+            </div>
+            <div class="p-5 sm:p-6 rounded-2xl bg-violet-500/10 border border-violet-500/25">
+              <div class="inline-block text-sm font-bold px-3 py-1 rounded-lg bg-violet-500/15 text-violet-700 dark:text-violet-300 mb-2">/사과</div>
+              <p class="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">캐릭터가 {{user}}에게 사과함.</p>
+            </div>
+          </section>
+      `;
+
       const personaHtml = plot.persona ? `
           <section>
             <div class="flex items-center gap-2.5 mb-4">
@@ -1002,7 +1015,8 @@
             </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">${npcsHtml}</div>
           </section>` : ''}
-${personaHtml}
+${shortcutHtml}
+          ${personaHtml}
           <section>
             <div class="flex items-center gap-2.5 mb-4">
               <span class="w-1.5 h-6 rounded-full bg-amber-500"></span>
